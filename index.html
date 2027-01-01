@@ -358,6 +358,14 @@
   var nav = (navigator.language || "en").slice(0, 2).toLowerCase();
   if (nav === "uk" || nav === "be") nav = "ru";
   apply(saved || (T[nav] ? nav : "en"));
+
+  // Android: open the Play Store app itself; without it, the web page.
+  if (/Android/i.test(navigator.userAgent)) {
+    document.querySelectorAll('a[href^="https://play.google.com/store/"]').forEach(function (l) {
+      l.href = "intent://details?id=com.elk.lurkgo#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url=" + encodeURIComponent(l.href) + ";end";
+      l.removeAttribute("target");
+    });
+  }
 })();
 </script>
 </body>
