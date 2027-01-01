@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>LurkGo – creatures lurking on your street</title>
-<meta name="description" content="A photo walk with monsters on your own street – no sign-up, no ads. LurkGo is an augmented-reality walking game for Android. Pick a world, follow the radar and meet creatures at real places around you. Early access is open – join the test.">
+<meta name="description" content="A photo walk with monsters on your own street – no sign-up, no ads. LurkGo is an augmented-reality walking game for Android. Pick a world, follow the radar and meet creatures at real places around you. Early access is open on Google Play.">
 <meta name="theme-color" content="#050407">
 <link rel="canonical" href="https://lurkgo.app/">
 <link rel="icon" type="image/png" href="favicon.png">
@@ -102,14 +102,7 @@
   /* Early access */
   .join { position: relative; }
   .join-card { background: linear-gradient(var(--panel), var(--panel)) padding-box, var(--neon) border-box; border: 1.5px solid transparent; border-radius: 22px; padding: clamp(22px, 4vw, 40px); }
-  .join ol { list-style: none; counter-reset: s; padding: 0; margin: 8px 0 28px; display: grid; gap: 16px; }
-  .join li { counter-increment: s; display: grid; grid-template-columns: 38px 1fr; gap: 14px; align-items: start; }
-  .join li::before { content: counter(s); width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; font-weight: 700; background: rgba(255,255,255,0.08); border: 1px solid rgba(255,255,255,0.2); }
-  .join li b { display: block; }
-  .join li span { color: var(--soft); font-size: 15px; }
   .join .ctas { justify-content: flex-start; }
-  .why { margin-top: 26px; padding: 14px 16px; border-radius: 12px; background: rgba(255,180,58,0.07); border: 1px solid rgba(255,180,58,0.25); color: var(--soft); font-size: 15px; }
-  .why b { color: var(--halloween); }
 
   /* Community */
   .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
@@ -141,7 +134,7 @@
     <nav class="links">
       <a class="opt" href="#worlds" data-i18n="navWorlds">Worlds</a>
       <a class="opt" href="#community" data-i18n="navCommunity">Community</a>
-      <a href="#join" data-i18n="navJoin">Join the test</a>
+      <a href="#join" data-i18n="navJoin">Early access</a>
       <div class="lang" role="group" aria-label="Language">
         <button type="button" data-lang="en">EN</button>
         <button type="button" data-lang="de">DE</button>
@@ -167,9 +160,9 @@
     <p class="tagline" data-i18n="tagline">A photo walk with monsters on your own street. No sign-up, no ads.</p>
     <p class="sub" data-i18n="sub">An augmented-reality walking game. Pick a world, follow the radar and meet its creatures at real places near you, right through your phone camera.</p>
     <div class="ctas">
-      <a class="btn primary" href="#join">
+      <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.elk.lurkgo" target="_blank" rel="noopener">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
-        <span data-i18n="ctaJoin">Join early access</span>
+        <span data-i18n="ctaJoin">Get early access</span>
       </a>
       <a class="btn ghost" href="#worlds" data-i18n="ctaWorlds">See the worlds</a>
     </div>
@@ -224,25 +217,15 @@
   <div class="wrap">
     <div class="join-card">
       <p class="kicker" data-i18n="joinKicker">Early access</p>
-      <h2 data-i18n="joinTitle">Join the test on Google Play</h2>
-      <p class="lead" data-i18n="joinLead">LurkGo is in closed testing on Google Play. Testers get every update first and help decide what comes next.</p>
-      <ol>
-        <li><div><b data-i18n="j1t">Join the tester group</b><span data-i18n="j1p">One tap on “Join group” with the Google account you use on your phone. No waiting, no code.</span></div></li>
-        <li><div><b data-i18n="j2t">Tap “Install”</b><span data-i18n="j2p">On the page that opens, tap “Become a tester” with the same Google account.</span></div></li>
-        <li><div><b data-i18n="j3t">Get it from Google Play</b><span data-i18n="j3p">Follow the “Download it on Google Play” link on that page. Updates arrive like for any other app.</span></div></li>
-      </ol>
+      <h2 data-i18n="joinTitle">Get LurkGo on Google Play</h2>
+      <p class="lead" data-i18n="joinLead">LurkGo is in early access. Install it from Google Play, play every update first and help decide what comes next.</p>
       <div class="ctas">
-        <a class="btn primary" href="https://accounts.google.com/ServiceLogin?continue=https%3A%2F%2Fgroups.google.com%2Fg%2Fsmartsolutions-testers%2Fabout" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6"/><path d="M19 8v6M16 11h6"/></svg>
-          <span data-i18n="btnGroup">1 · Join group</span>
-        </a>
-        <a class="btn ghost" href="https://play.google.com/apps/testing/com.elk.lurkgo" target="_blank" rel="noopener">
+        <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.elk.lurkgo" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
-          <span data-i18n="btnTest">2 · Install</span>
+          <span data-i18n="btnPlay">Get early access</span>
         </a>
       </div>
-      <p class="platform" data-i18n="joinMail">“Install” says the app isn't available? Join the group first and wait a minute, then try again. Still stuck? Write to <a href="mailto:support@nochmalix.com">support@nochmalix.com</a>.</p>
-      <div class="why" data-i18n="why"><b>Why it matters:</b> Google Play opens a new app to everyone only after enough testers have played it for two weeks. Every tester brings the public release closer.</div>
+      <p class="platform" data-i18n="joinMail">Questions or trouble installing? Write to <a href="mailto:support@nochmalix.com">support@nochmalix.com</a>.</p>
     </div>
   </div>
 </section>
@@ -288,11 +271,11 @@
 (function () {
   var T = {
     de: {
-      navWorlds: "Welten", navCommunity: "Community", navJoin: "Mitmachen",
+      navWorlds: "Welten", navCommunity: "Community", navJoin: "Early Access",
       badge: "Early Access · Android",
       tagline: "Ein Foto-Spaziergang mit Monstern in deiner Straße. Ohne Anmeldung, ohne Werbung.",
       sub: "Ein Augmented-Reality-Spiel zum Spazierengehen. Wähle eine Welt, folge dem Radar und triff ihre Kreaturen an echten Orten in deiner Nähe – direkt durch die Handykamera.",
-      ctaJoin: "Early Access beitreten", ctaWorlds: "Welten ansehen",
+      ctaJoin: "Early Access holen", ctaWorlds: "Welten ansehen",
       platform: "Kostenlos · kein Konto · keine Werbung",
       howKicker: "So funktioniert's", howTitle: "Deine Nachbarschaft ist das Spielfeld",
       s1t: "Wähle eine Welt", s1p: "Halloween, Fantasy, Anime oder The Other Side. Jede hat eigene Kreaturen, Farben und Musik.",
@@ -308,14 +291,10 @@
       ownModels: "🧩 Eigene Monster: Lade ein beliebiges herunterladbares 3D-Modell von Sketchfab und triff es an der nächsten Ecke.",
       shotsKicker: "Von der Straße", shotsTitle: "Echte Straßen, unwirkliche Nachbarn",
       c1: "Etwas Großes am Ende der Straße", c2: "Das Radar zeigt, wer in der Nähe ist", c3: "Kürbisse auf dem Gehweg", c4: "Vier Welten zur Auswahl", c5: "Ein Friedhof, wo nie einer war", c6: "Wer hat den Kessel hier stehen lassen?",
-      joinKicker: "Early Access", joinTitle: "Mach beim Test auf Google Play mit",
-      joinLead: "LurkGo ist im geschlossenen Test auf Google Play. Tester bekommen jedes Update zuerst und bestimmen mit, was als Nächstes kommt.",
-      j1t: "Der Testergruppe beitreten", j1p: "Ein Tipp auf „Gruppe beitreten“ mit dem Google-Konto, das du auf dem Handy nutzt. Kein Warten, kein Code.",
-      j2t: "Auf „Installieren“ tippen", j2p: "Auf der Seite, die sich öffnet, mit demselben Google-Konto auf „Tester werden“ tippen.",
-      j3t: "Über Google Play installieren", j3p: "Folge dort dem Link zu Google Play. Updates kommen wie bei jeder anderen App.",
-      btnGroup: "1 · Gruppe beitreten", btnTest: "2 · Installieren",
-      joinMail: "„Installieren“ meldet, die App sei nicht verfügbar? Erst der Gruppe beitreten, eine Minute warten und nochmal versuchen. Klappt es nicht, schreib an <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
-      why: "<b>Warum das zählt:</b> Google Play gibt eine neue App erst für alle frei, wenn genug Tester sie zwei Wochen lang gespielt haben. Jeder Tester bringt den öffentlichen Start näher.",
+      joinKicker: "Early Access", joinTitle: "Hol dir LurkGo bei Google Play",
+      joinLead: "LurkGo ist im Early Access. Installiere es über Google Play, spiele jedes Update zuerst und bestimme mit, was als Nächstes kommt.",
+      btnPlay: "Early Access holen",
+      joinMail: "Fragen oder Probleme bei der Installation? Schreib an <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
       commKicker: "Community", commTitle: "Gestalte LurkGo mit",
       commLead: "LurkGo wird von einem unabhängigen Entwickler in Bayern gemacht. Deine Fotos, Ideen und Fehlerberichte entscheiden, was als Nächstes kommt.",
       k1t: "📸 Teile deine Begegnungen", k1p: "Eine Kreatur an einem tollen Ort erwischt? Schick uns das Foto – die besten erscheinen hier.", k1a: "Foto senden →",
@@ -326,7 +305,7 @@
       fPrivacy: "Datenschutz", fTerms: "Nutzungsbedingungen"
     },
     ru: {
-      navWorlds: "Миры", navCommunity: "Сообщество", navJoin: "Участвовать",
+      navWorlds: "Миры", navCommunity: "Сообщество", navJoin: "Ранний доступ",
       badge: "Ранний доступ · Android",
       tagline: "Фотопрогулка с монстрами на твоей улице. Без регистрации, без рекламы.",
       sub: "Игра-прогулка в дополненной реальности. Выбери мир, следуй за радаром и встречай его существ в реальных местах рядом с тобой – прямо через камеру телефона.",
@@ -346,14 +325,10 @@
       ownModels: "🧩 Свои монстры: загрузи любую скачиваемую 3D-модель со Sketchfab и встреть её за ближайшим углом.",
       shotsKicker: "С улицы", shotsTitle: "Настоящие улицы, ненастоящие соседи",
       c1: "Что-то высокое в конце улицы", c2: "Радар показывает, кто рядом", c3: "Тыквы на тротуаре", c4: "Четыре мира на выбор", c5: "Кладбище там, где его не было", c6: "Кто оставил здесь котёл?",
-      joinKicker: "Ранний доступ", joinTitle: "Присоединяйся к тестированию в Google Play",
-      joinLead: "LurkGo сейчас в закрытом тестировании в Google Play. Тестеры получают каждое обновление первыми и помогают решить, что будет дальше.",
-      j1t: "Вступи в группу тестеров", j1p: "Одно нажатие «Вступить в группу» с Google-аккаунта, который стоит на телефоне. Без ожидания и без кода.",
-      j2t: "Нажми «Установить»", j2p: "На открывшейся странице нажми «Стать тестировщиком» под тем же Google-аккаунтом.",
-      j3t: "Установи из Google Play", j3p: "Перейди по ссылке на Google Play с той же страницы. Обновления приходят как у любого приложения.",
-      btnGroup: "1 · Вступить в группу", btnTest: "2 · Установить",
-      joinMail: "«Установить» пишет, что приложение недоступно? Сначала вступи в группу, подожди минуту и попробуй снова. Не получается – напиши на <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
-      why: "<b>Почему это важно:</b> Google Play открывает новое приложение для всех только после того, как достаточно тестеров поиграли в него две недели. Каждый тестер приближает публичный релиз.",
+      joinKicker: "Ранний доступ", joinTitle: "Установи LurkGo из Google Play",
+      joinLead: "LurkGo в раннем доступе. Установи игру из Google Play, получай каждое обновление первым и помогай решить, что будет дальше.",
+      btnPlay: "Получить ранний доступ",
+      joinMail: "Вопросы или не получается установить? Напиши на <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
       commKicker: "Сообщество", commTitle: "Делай LurkGo вместе с нами",
       commLead: "LurkGo делает один независимый разработчик из Баварии. Твои снимки, идеи и сообщения об ошибках решают, что появится дальше.",
       k1t: "📸 Делись встречами", k1p: "Поймал существо в классном месте? Пришли снимок – лучшие появятся здесь.", k1a: "Прислать снимок →",
