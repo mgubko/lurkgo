@@ -110,7 +110,6 @@
   .card h3 { margin: 0 0 6px; font-size: 17px; }
   .card p { margin: 0 0 10px; color: var(--soft); font-size: 15px; }
   .card a { font-weight: 600; text-decoration: none; }
-  .soon { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); border: 1px solid var(--line); border-radius: 10px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; }
 
   /* Safety + footer */
   .safety { display: flex; gap: 16px; align-items: flex-start; background: rgba(255,90,74,0.06); border: 1px solid rgba(255,90,74,0.28); border-radius: 16px; padding: 18px 20px; }
@@ -167,6 +166,7 @@
       <a class="btn ghost" href="#worlds" data-i18n="ctaWorlds">See the worlds</a>
     </div>
     <p class="platform" data-i18n="platform">Free · no account · no ads</p>
+    <p class="platform" data-i18n="status">Not in active development at the moment</p>
   </div>
 </section>
 
@@ -218,7 +218,7 @@
     <div class="join-card">
       <p class="kicker" data-i18n="joinKicker">Early access</p>
       <h2 data-i18n="joinTitle">Get LurkGo on Google Play</h2>
-      <p class="lead" data-i18n="joinLead">LurkGo is in early access. Install it from Google Play, play every update first and help decide what comes next.</p>
+      <p class="lead" data-i18n="joinLead">LurkGo is available on Google Play in early access. It is not in active development at the moment.</p>
       <div class="ctas">
         <a class="btn primary" href="https://play.google.com/store/apps/details?id=com.elk.lurkgo" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M4 2.8v18.4c0 .5.5.8 1 .6l15.6-9.2c.4-.3.4-.9 0-1.2L5 2.2c-.5-.2-1 .1-1 .6z"/></svg>
@@ -233,13 +233,11 @@
 <section id="community">
   <div class="wrap">
     <p class="kicker" data-i18n="commKicker">Community</p>
-    <h2 data-i18n="commTitle">Help shape LurkGo</h2>
-    <p class="lead" data-i18n="commLead">LurkGo is made by one independent developer in Bavaria. Your shots, ideas and bug reports decide what gets built next.</p>
+    <h2 data-i18n="commTitle">Your shots and feedback</h2>
+    <p class="lead" data-i18n="commLead">LurkGo is an app by SMART Solutions GbR from Bavaria. You are welcome to send us your shots and bug reports.</p>
     <div class="cards">
-      <div class="card"><h3 data-i18n="k1t">📸 Share your encounters</h3><p data-i18n="k1p">Caught a creature in a great spot? Send us the shot – the best ones will appear here.</p><a href="mailto:support@nochmalix.com?subject=LurkGo%20shot" data-i18n="k1a">Send a shot →</a></div>
-      <div class="card"><h3 data-i18n="k2t">💡 Ideas and new worlds</h3><p data-i18n="k2p">Which world, creature or feature should come next? Tell us.</p><a href="mailto:support@nochmalix.com?subject=LurkGo%20idea" data-i18n="k2a">Suggest an idea →</a></div>
+      <div class="card"><h3 data-i18n="k1t">📸 Share your encounters</h3><p data-i18n="k1p">Caught a creature in a great spot? Send us the shot.</p><a href="mailto:support@nochmalix.com?subject=LurkGo%20shot" data-i18n="k1a">Send a shot →</a></div>
       <div class="card"><h3 data-i18n="k3t">🐞 Report a bug</h3><p data-i18n="k3p">Creature in the wrong place or app acting up? Tell us your phone model and what happened.</p><a href="mailto:support@nochmalix.com?subject=LurkGo%20bug" data-i18n="k3a">Report a bug →</a></div>
-      <div class="card"><h3><span data-i18n="k4t">🗺️ Gallery and news</span><span class="soon" data-i18n="soon">soon</span></h3><p data-i18n="k4p">A gallery of player shots, release notes and community events will live on this page.</p></div>
     </div>
   </div>
 </section>
@@ -257,7 +255,7 @@
 
 <footer>
   <div class="wrap">
-    <span>© 2026 LurkGo</span>
+    <span>© 2026 SMART Solutions GbR</span>
     <nav>
       <a href="privacy.html" data-i18n="fPrivacy">Privacy policy</a>
       <a href="terms.html" data-i18n="fTerms">Terms of use</a>
@@ -277,6 +275,7 @@
       sub: "Ein Augmented-Reality-Spiel zum Spazierengehen. Wähle eine Welt, folge dem Radar und triff ihre Kreaturen an echten Orten in deiner Nähe – direkt durch die Handykamera.",
       ctaJoin: "Early Access holen", ctaWorlds: "Welten ansehen",
       platform: "Kostenlos · kein Konto · keine Werbung",
+      status: "Derzeit nicht in aktiver Entwicklung",
       howKicker: "So funktioniert's", howTitle: "Deine Nachbarschaft ist das Spielfeld",
       s1t: "Wähle eine Welt", s1p: "Halloween, Fantasy, Anime oder The Other Side. Jede hat eigene Kreaturen, Farben und Musik.",
       s2t: "Folge dem Radar", s2p: "Die Karte zeigt, wer in der Nähe lauert. Geh zu Fuß hin – im Fahrzeug verstecken sie sich.",
@@ -292,15 +291,13 @@
       shotsKicker: "Von der Straße", shotsTitle: "Echte Straßen, unwirkliche Nachbarn",
       c1: "Etwas Großes am Ende der Straße", c2: "Das Radar zeigt, wer in der Nähe ist", c3: "Kürbisse auf dem Gehweg", c4: "Vier Welten zur Auswahl", c5: "Ein Friedhof, wo nie einer war", c6: "Wer hat den Kessel hier stehen lassen?",
       joinKicker: "Early Access", joinTitle: "Hol dir LurkGo bei Google Play",
-      joinLead: "LurkGo ist im Early Access. Installiere es über Google Play, spiele jedes Update zuerst und bestimme mit, was als Nächstes kommt.",
+      joinLead: "LurkGo ist bei Google Play im Early Access erhältlich. Die App ist derzeit nicht in aktiver Entwicklung.",
       btnPlay: "Early Access holen",
       joinMail: "Fragen oder Probleme bei der Installation? Schreib an <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
-      commKicker: "Community", commTitle: "Gestalte LurkGo mit",
-      commLead: "LurkGo wird von einem unabhängigen Entwickler in Bayern gemacht. Deine Fotos, Ideen und Fehlerberichte entscheiden, was als Nächstes kommt.",
-      k1t: "📸 Teile deine Begegnungen", k1p: "Eine Kreatur an einem tollen Ort erwischt? Schick uns das Foto – die besten erscheinen hier.", k1a: "Foto senden →",
-      k2t: "💡 Ideen und neue Welten", k2p: "Welche Welt, Kreatur oder Funktion soll als Nächstes kommen? Sag es uns.", k2a: "Idee vorschlagen →",
+      commKicker: "Community", commTitle: "Deine Fotos und Rückmeldungen",
+      commLead: "LurkGo ist eine App der SMART Solutions GbR aus Bayern. Schick uns gern deine Fotos und Fehlerberichte.",
+      k1t: "📸 Teile deine Begegnungen", k1p: "Eine Kreatur an einem tollen Ort erwischt? Schick uns das Foto.", k1a: "Foto senden →",
       k3t: "🐞 Fehler melden", k3p: "Kreatur am falschen Ort oder die App spinnt? Nenn uns dein Handymodell und was passiert ist.", k3a: "Fehler melden →",
-      k4t: "🗺️ Galerie und News", soon: "bald", k4p: "Eine Galerie mit Spielerfotos, Versionshinweise und Community-Events kommen auf diese Seite.",
       safety: "Sicher spielen: Kreaturen erscheinen nur auf öffentlichen Fußwegen und Gehsteigen, die App markiert Straßen in AR und pausiert, wenn du rennst. Achte immer auf Verkehr und Umgebung und bleib stehen, bevor du aufs Handy schaust.",
       fPrivacy: "Datenschutz", fTerms: "Nutzungsbedingungen"
     },
@@ -311,6 +308,7 @@
       sub: "Игра-прогулка в дополненной реальности. Выбери мир, следуй за радаром и встречай его существ в реальных местах рядом с тобой – прямо через камеру телефона.",
       ctaJoin: "Получить ранний доступ", ctaWorlds: "Посмотреть миры",
       platform: "Бесплатно · без аккаунта · без рекламы",
+      status: "Сейчас активно не развивается",
       howKicker: "Как это работает", howTitle: "Твой район – это игровое поле",
       s1t: "Выбери мир", s1p: "Хэллоуин, Фэнтези, Аниме или The Other Side. У каждого свои существа, цвета и музыка.",
       s2t: "Следуй за радаром", s2p: "Карта показывает, кто прячется рядом. Иди к ним пешком – в транспорте они прячутся.",
@@ -326,15 +324,13 @@
       shotsKicker: "С улицы", shotsTitle: "Настоящие улицы, ненастоящие соседи",
       c1: "Что-то высокое в конце улицы", c2: "Радар показывает, кто рядом", c3: "Тыквы на тротуаре", c4: "Четыре мира на выбор", c5: "Кладбище там, где его не было", c6: "Кто оставил здесь котёл?",
       joinKicker: "Ранний доступ", joinTitle: "Установи LurkGo из Google Play",
-      joinLead: "LurkGo в раннем доступе. Установи игру из Google Play, получай каждое обновление первым и помогай решить, что будет дальше.",
+      joinLead: "LurkGo доступна в Google Play в раннем доступе. Сейчас игра активно не развивается.",
       btnPlay: "Получить ранний доступ",
       joinMail: "Вопросы или не получается установить? Напиши на <a href=\"mailto:support@nochmalix.com\">support@nochmalix.com</a>.",
-      commKicker: "Сообщество", commTitle: "Делай LurkGo вместе с нами",
-      commLead: "LurkGo делает один независимый разработчик из Баварии. Твои снимки, идеи и сообщения об ошибках решают, что появится дальше.",
-      k1t: "📸 Делись встречами", k1p: "Поймал существо в классном месте? Пришли снимок – лучшие появятся здесь.", k1a: "Прислать снимок →",
-      k2t: "💡 Идеи и новые миры", k2p: "Какой мир, существо или функцию сделать следующими? Расскажи.", k2a: "Предложить идею →",
+      commKicker: "Сообщество", commTitle: "Твои снимки и отзывы",
+      commLead: "LurkGo – приложение компании SMART Solutions GbR из Баварии. Присылай нам свои снимки и сообщения об ошибках.",
+      k1t: "📸 Делись встречами", k1p: "Поймал существо в классном месте? Пришли нам снимок.", k1a: "Прислать снимок →",
       k3t: "🐞 Сообщить об ошибке", k3p: "Существо не на месте или приложение капризничает? Напиши модель телефона и что случилось.", k3a: "Сообщить об ошибке →",
-      k4t: "🗺️ Галерея и новости", soon: "скоро", k4p: "Здесь появятся галерея снимков игроков, новости обновлений и события сообщества.",
       safety: "Играй безопасно: существа появляются только на общественных тротуарах и пешеходных дорожках, приложение отмечает дороги в AR и ставит паузу, когда ты бежишь. Всегда следи за транспортом и окружением и остановись, прежде чем смотреть в телефон.",
       fPrivacy: "Конфиденциальность", fTerms: "Условия использования"
     }
